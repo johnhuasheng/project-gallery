@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="适合从两指打字开始的中文指法练习室。逐步学习基准键，查看手指提示，练习准确输入。">
+  <meta name="theme-color" content="#f4f3ef">
+  <title>指尖练习室 · 从两指到盲打</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="engine.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a href="#" class="brand" aria-label="指尖练习室首页"><span class="brand-mark" aria-hidden="true">f<span>j</span></span><span>指尖练习室<small>每根手指，都有自己的位置</small></span></a>
+    <div class="header-actions"><span class="daily"><span class="daily-dot"></span>今天已练 <b id="daily-time">0 分钟</b></span><button type="button" class="quiet-button" id="history-button">练习记录 <span aria-hidden="true">↗</span></button></div>
+  </header>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="练习课程">
+      <div class="sidebar-title"><span>你的练习路线</span><span id="course-count">0 / 12</span></div>
+      <div class="overall-track"><div id="overall-fill"></div></div>
+      <div id="lesson-list" class="lesson-list"></div>
+      <button type="button" class="review-button" id="review-button"><span aria-hidden="true">↻</span><span>练练容易打错的键<small id="review-caption">完成练习后，按错键生成</small></span></button>
+      <div class="sidebar-note"><span class="note-icon" aria-hidden="true">✦</span><p>每天留出 10 分钟。<br>先练准，再慢慢练快。</p></div>
+    </aside>
+    <main>
+      <section class="intro">
+        <div><div class="eyebrow">从两指打字开始 · 适合初学者</div><h1>从 <span>F</span> 和 <span>J</span>，开始你的盲打。</h1><p>摸到两个小凸点，让双手找到自己的位置。</p></div>
+        <button type="button" class="outline-button map-button" id="map-button"><span aria-hidden="true">⌨</span> 查看完整指法</button>
+      </section>
+      <section class="practice-layout" aria-label="当前打字练习">
+        <div class="practice-card">
+          <div class="practice-heading"><div><span class="lesson-number" id="lesson-number">LESSON 01</span><h2 id="lesson-title">找到两根食指</h2></div><span class="practice-state" id="phase-label">准备开始</span></div>
+          <p id="lesson-description" class="lesson-description"></p>
+          <div class="stats-row" aria-label="练习数据"><div><span>正确率</span><strong id="accuracy-stat">—</strong></div><div><span>练习时间</span><strong id="time-stat">00:00</strong></div><div><span>正确字符 / 分钟</span><strong id="speed-stat">—</strong></div></div>
+          <div class="example-toolbar"><span id="example-label" aria-live="polite">第 1 组 / 共 8 组</span><button type="button" id="change-example-button" class="example-button" title="切换后从新的一组开始练习">换一组 <span aria-hidden="true">↻</span></button></div>
+          <div id="typing-text" class="typing-text" aria-label="需要输入的练习文本"></div>
+          <label for="typing-input" class="sr-only">打字练习输入框，请使用英文输入状态</label>
+          <input type="text" id="typing-input" class="typing-input" placeholder="点击「开始练习」，再用键盘输入上面的字符" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="input-tip" disabled>
+          <div class="practice-footer"><p id="input-tip" aria-live="polite">打错会停在当前字符，按对后继续。空格也需要输入。</p><div class="session-actions"><button type="button" id="restart-button" class="icon-button" aria-label="重新开始本节练习" title="重新开始本节练习">↻</button><button type="button" id="start-button" class="primary-button">开始练习 <span aria-hidden="true">→</span></button></div></div>
+          <div class="lesson-progress"><div class="lesson-progress-track"><div id="lesson-fill"></div></div><span id="lesson-position">0 / 31</span></div>
+        </div>
+        <aside class="finger-card" aria-label="下一键的手指提示">
+          <div class="eyebrow">下一键 · 用这根手指</div>
+          <div class="next-key" id="next-key">F</div>
+          <h3 id="finger-name">左手食指</h3>
+          <p class="return-home" id="return-home">基准位置 F</p>
+          <div id="hands-visual" class="hands-visual"></div>
+          <p class="finger-instruction" id="finger-instruction">轻轻搭在 F 上，按完保持原位。</p>
+          <div class="home-reminder"><span>左手 <b>A S D F</b></span><span>右手 <b>J K L ;</b></span></div>
+        </aside>
+      </section>
+      <section class="keyboard-card" aria-label="键盘指法提示">
+        <div class="keyboard-heading"><h2>看提示，让手指记住位置</h2><span><i class="legend-active"></i>下一键 <i class="legend-home"></i>基准键</span></div>
+        <div id="keyboard" class="keyboard"></div>
+        <div class="keyboard-legend"><span><i class="swatch pink"></i>小指</span><span><i class="swatch green"></i>无名指</span><span><i class="swatch peach"></i>中指</span><span><i class="swatch blue"></i>食指</span><span class="keyboard-hint">两根食指各管两列，拇指负责空格</span></div>
+      </section>
+      <section class="small-tips" aria-label="练习提醒"><div><span>01</span><p><b>手指先放好</b>左手 ASDF，右手 JKL;，自然弯曲、轻轻搭着。</p></div><div><span>02</span><p><b>伸出去，再回来</b>初学时按完其他键，找回这根手指的基准位置。</p></div><div><span>03</span><p><b>换指法，慢一点正常</b>按提示使用对应手指，比眼前的速度更值得关注。</p></div></section>
+      <footer class="page-footer"><span>把注意力留给手指，每次进步一点点。</span><span id="storage-status">进度保存在当前浏览器</span></footer>
+    </main>
+  </div>
+  <dialog id="result-dialog" class="result-dialog" aria-labelledby="result-title">
+    <button type="button" class="dialog-close" data-close="result-dialog" aria-label="关闭练习结果">×</button><div class="result-art" aria-hidden="true">✓</div><div class="eyebrow">这一小节，完成了</div><h2 id="result-title">手指又熟悉了一点。</h2><p id="result-subtitle"></p>
+    <div class="result-metrics"><div><strong id="result-accuracy"></strong><span>正确率</span></div><div><strong id="result-time"></strong><span>练习时间</span></div><div><strong id="result-errors"></strong><span>错键次数</span></div></div><p id="result-weak" class="result-weak"></p><p id="result-finger-note" class="result-finger-note">网页能检查按键是否正确；手指是否用对，请按提示自行确认。</p>
+    <div class="result-actions"><button type="button" class="outline-button" id="repeat-button">再练一遍</button><button type="button" class="outline-button" id="next-example-button">换一组练</button><button type="button" class="primary-button" id="next-button">下一节 <span aria-hidden="true">→</span></button></div>
+  </dialog>
+  <dialog id="map-dialog" class="map-dialog" aria-labelledby="map-title"><button type="button" class="dialog-close" data-close="map-dialog" aria-label="关闭完整指法">×</button><div class="eyebrow">常见 QWERTY 键盘 · 字母区</div><h2 id="map-title">每根手指的负责范围</h2><p class="dialog-intro">F、J 的小凸点帮助你定位；拇指负责空格。</p><div id="finger-map-table" class="finger-map-table"></div><div class="function-keys"><b>常用辅助键</b><p>Tab、Caps Lock：左手小指。Enter、Backspace：右手小指。输入大写或上档符号时，用另一只手的小指按 Shift。</p></div></dialog>
+  <dialog id="history-dialog" class="history-dialog" aria-labelledby="history-title"><button type="button" class="dialog-close" data-close="history-dialog" aria-label="关闭练习记录">×</button><div class="eyebrow">每一次认真输入，都算数</div><h2 id="history-title">你的练习记录</h2><div id="history-content"></div><p class="history-note">课程建议以 95% 正确率为复习参考。记录只保存在这个浏览器，换浏览器或清理站点数据后不会保留。</p></dialog>
+  <noscript><p class="noscript">请启用浏览器 JavaScript 后使用打字练习。</p></noscript>
+</body>
+</html>

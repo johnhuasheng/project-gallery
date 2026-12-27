@@ -1,0 +1,3483 @@
+{
+  "generated_at": "2026-12-06T14:05:38.198611+00:00",
+  "blender_version": "5.2.1 LTS",
+  "coordinate_system": "Right-handed metric Y-up (1.0 = 1m)",
+  "exhibits": {
+    "planetary-gearbox": {
+      "total_parts": 12,
+      "total_vertices": 33178,
+      "total_triangles": 34960,
+      "bbox_min": [
+        -0.1085,
+        -0.1085,
+        -0.128
+      ],
+      "bbox_max": [
+        0.1085,
+        0.1085,
+        0.12
+      ],
+      "parts": [
+        {
+          "node": "housing_rear",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            -0.054
+          ],
+          "bbox_size": [
+            0.212,
+            0.212,
+            0.068
+          ],
+          "vertices": 1144,
+          "triangles": 1264,
+          "material": "CastIronDark"
+        },
+        {
+          "node": "bearing_input",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            -0.052
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            -0.052
+          ],
+          "bbox_size": [
+            0.082,
+            0.082,
+            0.015
+          ],
+          "vertices": 2528,
+          "triangles": 4016,
+          "material": "ChromeShaftSteel"
+        },
+        {
+          "node": "sun_gear_shaft",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            -0.052
+          ],
+          "bbox_size": [
+            0.04998,
+            0.04949,
+            0.152
+          ],
+          "vertices": 2152,
+          "triangles": 1988,
+          "material": "AnodizedAmber"
+        },
+        {
+          "node": "ring_gear",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bbox_size": [
+            0.21699,
+            0.21699,
+            0.04
+          ],
+          "vertices": 7552,
+          "triangles": 6912,
+          "material": "HardenedGearSteel"
+        },
+        {
+          "node": "planet_gear_1",
+          "parent": null,
+          "pivot": [
+            0.05625,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.05632,
+            0.0,
+            0.0
+          ],
+          "bbox_size": [
+            0.07233,
+            0.07246,
+            0.036
+          ],
+          "vertices": 3480,
+          "triangles": 3264,
+          "material": "MachinedSteel"
+        },
+        {
+          "node": "planet_gear_2",
+          "parent": null,
+          "pivot": [
+            -0.02812,
+            0.04871,
+            0.0
+          ],
+          "world_center": [
+            -0.02805,
+            0.04871,
+            0.0
+          ],
+          "bbox_size": [
+            0.07233,
+            0.07246,
+            0.036
+          ],
+          "vertices": 3480,
+          "triangles": 3264,
+          "material": "MachinedSteel"
+        },
+        {
+          "node": "planet_gear_3",
+          "parent": null,
+          "pivot": [
+            -0.02812,
+            -0.04871,
+            0.0
+          ],
+          "world_center": [
+            -0.02805,
+            -0.04871,
+            0.0
+          ],
+          "bbox_size": [
+            0.07233,
+            0.07246,
+            0.036
+          ],
+          "vertices": 3480,
+          "triangles": 3264,
+          "material": "MachinedSteel"
+        },
+        {
+          "node": "planet_pins",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.01406,
+            0.0,
+            0.001
+          ],
+          "bbox_size": [
+            0.10617,
+            0.11923,
+            0.064
+          ],
+          "vertices": 864,
+          "triangles": 852,
+          "material": "PhosphorBronze"
+        },
+        {
+          "node": "planet_carrier",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            0.045
+          ],
+          "bbox_size": [
+            0.148,
+            0.148,
+            0.15
+          ],
+          "vertices": 1882,
+          "triangles": 1712,
+          "material": "AnodizedBlue"
+        },
+        {
+          "node": "bearing_output",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.048
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            0.048
+          ],
+          "bbox_size": [
+            0.108,
+            0.108,
+            0.018
+          ],
+          "vertices": 2784,
+          "triangles": 4520,
+          "material": "ChromeShaftSteel"
+        },
+        {
+          "node": "housing_front",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            0.048
+          ],
+          "bbox_size": [
+            0.212,
+            0.212,
+            0.056
+          ],
+          "vertices": 1080,
+          "triangles": 1248,
+          "material": "BrushedAluminum"
+        },
+        {
+          "node": "fastener_bolts",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            0.007
+          ],
+          "bbox_size": [
+            0.19756,
+            0.19776,
+            0.124
+          ],
+          "vertices": 2752,
+          "triangles": 2656,
+          "material": "ChromeShaftSteel"
+        }
+      ],
+      "exhibit_id": "planetary-gearbox",
+      "glb_file": "/models/planetary-gearbox.glb",
+      "file_size_kb": 954.2
+    },
+    "motor-3phase": {
+      "total_parts": 12,
+      "total_vertices": 16968,
+      "total_triangles": 17952,
+      "bbox_min": [
+        -0.132,
+        -0.138,
+        -0.198
+      ],
+      "bbox_max": [
+        0.132,
+        0.165,
+        0.228
+      ],
+      "parts": [
+        {
+          "node": "stator_frame",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            -0.011,
+            0.0
+          ],
+          "bbox_size": [
+            0.264,
+            0.254,
+            0.21
+          ],
+          "vertices": 1016,
+          "triangles": 764,
+          "material": "GraphiteHousing"
+        },
+        {
+          "node": "stator_core",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bbox_size": [
+            0.211,
+            0.211,
+            0.164
+          ],
+          "vertices": 1440,
+          "triangles": 1152,
+          "material": "SiliconSteelCore"
+        },
+        {
+          "node": "stator_windings",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bbox_size": [
+            0.19158,
+            0.19268,
+            0.22569
+          ],
+          "vertices": 1728,
+          "triangles": 864,
+          "material": "ElectrolyticCopper"
+        },
+        {
+          "node": "rotor_shaft",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            0.02
+          ],
+          "bbox_size": [
+            0.048,
+            0.048,
+            0.416
+          ],
+          "vertices": 424,
+          "triangles": 400,
+          "material": "ChromeShaftSteel"
+        },
+        {
+          "node": "rotor_core_cage",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bbox_size": [
+            0.1315,
+            0.1315,
+            0.202
+          ],
+          "vertices": 2528,
+          "triangles": 1856,
+          "material": "BrushedAluminum"
+        },
+        {
+          "node": "bearing_drive",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.122
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            0.122
+          ],
+          "bbox_size": [
+            0.09,
+            0.09,
+            0.016
+          ],
+          "vertices": 2528,
+          "triangles": 4016,
+          "material": "ChromeShaftSteel"
+        },
+        {
+          "node": "bearing_nondrive",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            -0.122
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            -0.122
+          ],
+          "bbox_size": [
+            0.09,
+            0.09,
+            0.016
+          ],
+          "vertices": 2528,
+          "triangles": 4016,
+          "material": "ChromeShaftSteel"
+        },
+        {
+          "node": "endbell_front",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            0.1255
+          ],
+          "bbox_size": [
+            0.232,
+            0.232,
+            0.041
+          ],
+          "vertices": 1048,
+          "triangles": 1216,
+          "material": "CastIronDark"
+        },
+        {
+          "node": "endbell_rear",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            -0.1245
+          ],
+          "bbox_size": [
+            0.232,
+            0.232,
+            0.039
+          ],
+          "vertices": 1048,
+          "triangles": 1216,
+          "material": "CastIronDark"
+        },
+        {
+          "node": "cooling_fan",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            -0.164
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            -0.165
+          ],
+          "bbox_size": [
+            0.188,
+            0.188,
+            0.026
+          ],
+          "vertices": 808,
+          "triangles": 724,
+          "material": "AnodizedBlue"
+        },
+        {
+          "node": "fan_cowl",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            -0.164
+          ],
+          "bbox_size": [
+            0.228,
+            0.228,
+            0.068
+          ],
+          "vertices": 1376,
+          "triangles": 1280,
+          "material": "GraphiteHousing"
+        },
+        {
+          "node": "terminal_box",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.136,
+            0.0
+          ],
+          "world_center": [
+            0.01,
+            0.1395,
+            0.0
+          ],
+          "bbox_size": [
+            0.116,
+            0.051,
+            0.1
+          ],
+          "vertices": 496,
+          "triangles": 448,
+          "material": "PhosphorBronze"
+        }
+      ],
+      "exhibit_id": "motor-3phase",
+      "glb_file": "/models/motor-3phase.glb",
+      "file_size_kb": 513.0
+    },
+    "engine-4stroke": {
+      "total_parts": 14,
+      "total_vertices": 29504,
+      "total_triangles": 28248,
+      "bbox_min": [
+        -0.098,
+        -0.105,
+        -0.114
+      ],
+      "bbox_max": [
+        0.098,
+        0.296,
+        0.112
+      ],
+      "parts": [
+        {
+          "node": "crankcase_lower",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            -0.069,
+            0.0
+          ],
+          "bbox_size": [
+            0.172,
+            0.072,
+            0.174
+          ],
+          "vertices": 168,
+          "triangles": 84,
+          "material": "CastIronDark"
+        },
+        {
+          "node": "crankcase_upper",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.008,
+            0.0
+          ],
+          "bbox_size": [
+            0.148,
+            0.088,
+            0.168
+          ],
+          "vertices": 608,
+          "triangles": 560,
+          "material": "GraphiteHousing"
+        },
+        {
+          "node": "cylinder_block",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.125,
+            -0.0
+          ],
+          "bbox_size": [
+            0.152,
+            0.146,
+            0.152
+          ],
+          "vertices": 4640,
+          "triangles": 4640,
+          "material": "BrushedAluminum"
+        },
+        {
+          "node": "crankshaft",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            -0.0025,
+            0.002
+          ],
+          "bbox_size": [
+            0.068,
+            0.107,
+            0.22
+          ],
+          "vertices": 688,
+          "triangles": 620,
+          "material": "ChromeShaftSteel"
+        },
+        {
+          "node": "flywheel",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            -0.102
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            -0.102
+          ],
+          "bbox_size": [
+            0.17399,
+            0.17399,
+            0.024
+          ],
+          "vertices": 6496,
+          "triangles": 6048,
+          "material": "HardenedGearSteel"
+        },
+        {
+          "node": "connecting_rod",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.162,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0945,
+            0.0
+          ],
+          "bbox_size": [
+            0.049,
+            0.166,
+            0.024
+          ],
+          "vertices": 600,
+          "triangles": 540,
+          "material": "ForgedTitanium"
+        },
+        {
+          "node": "piston_assembly",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.162,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.167,
+            0.0
+          ],
+          "bbox_size": [
+            0.079,
+            0.046,
+            0.079
+          ],
+          "vertices": 1920,
+          "triangles": 1916,
+          "material": "MachinedSteel"
+        },
+        {
+          "node": "cylinder_head",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.228,
+            0.0
+          ],
+          "bbox_size": [
+            0.196,
+            0.056,
+            0.142
+          ],
+          "vertices": 472,
+          "triangles": 460,
+          "material": "GraphiteHousing"
+        },
+        {
+          "node": "valve_intake",
+          "parent": null,
+          "pivot": [
+            -0.019,
+            0.2,
+            0.0
+          ],
+          "world_center": [
+            -0.02344,
+            0.22495,
+            0.0
+          ],
+          "bbox_size": [
+            0.036,
+            0.06075,
+            0.059
+          ],
+          "vertices": 512,
+          "triangles": 488,
+          "material": "AnodizedBlue"
+        },
+        {
+          "node": "valve_exhaust",
+          "parent": null,
+          "pivot": [
+            0.019,
+            0.2,
+            0.0
+          ],
+          "world_center": [
+            0.02344,
+            0.22495,
+            0.0
+          ],
+          "bbox_size": [
+            0.036,
+            0.06075,
+            0.059
+          ],
+          "vertices": 512,
+          "triangles": 488,
+          "material": "InconelSuperalloy"
+        },
+        {
+          "node": "valve_springs",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            -0.0004,
+            0.22994,
+            0.0
+          ],
+          "bbox_size": [
+            0.0804,
+            0.03946,
+            0.051
+          ],
+          "vertices": 5040,
+          "triangles": 4968,
+          "material": "PhosphorBronze"
+        },
+        {
+          "node": "camshaft_intake",
+          "parent": null,
+          "pivot": [
+            -0.034,
+            0.264,
+            0.0
+          ],
+          "world_center": [
+            -0.034,
+            0.264,
+            0.005
+          ],
+          "bbox_size": [
+            0.05198,
+            0.05198,
+            0.166
+          ],
+          "vertices": 3840,
+          "triangles": 3644,
+          "material": "ChromeShaftSteel"
+        },
+        {
+          "node": "camshaft_exhaust",
+          "parent": null,
+          "pivot": [
+            0.034,
+            0.264,
+            0.0
+          ],
+          "world_center": [
+            0.034,
+            0.264,
+            0.005
+          ],
+          "bbox_size": [
+            0.05198,
+            0.05198,
+            0.166
+          ],
+          "vertices": 3840,
+          "triangles": 3644,
+          "material": "ChromeShaftSteel"
+        },
+        {
+          "node": "spark_plug_cover",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.25,
+            0.0
+          ],
+          "bbox_size": [
+            0.128,
+            0.092,
+            0.132
+          ],
+          "vertices": 168,
+          "triangles": 148,
+          "material": "CeramicWhite"
+        }
+      ],
+      "exhibit_id": "engine-4stroke",
+      "glb_file": "/models/engine-4stroke.glb",
+      "file_size_kb": 844.9
+    },
+    "aero-turbofan": {
+      "total_parts": 12,
+      "total_vertices": 19396,
+      "total_triangles": 14824,
+      "bbox_min": [
+        -0.186,
+        -0.186,
+        -0.32
+      ],
+      "bbox_max": [
+        0.186,
+        0.186,
+        0.305
+      ],
+      "parts": [
+        {
+          "node": "nacelle_left",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            -0.093,
+            0.0,
+            0.071
+          ],
+          "bbox_size": [
+            0.186,
+            0.372,
+            0.442
+          ],
+          "vertices": 454,
+          "triangles": 616,
+          "material": "BrushedAluminum"
+        },
+        {
+          "node": "nacelle_right",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.093,
+            0.0,
+            0.071
+          ],
+          "bbox_size": [
+            0.186,
+            0.372,
+            0.442
+          ],
+          "vertices": 454,
+          "triangles": 616,
+          "material": "IndustrialRobotSilver"
+        },
+        {
+          "node": "fan_rotor",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            0.2536
+          ],
+          "bbox_size": [
+            0.32,
+            0.31922,
+            0.1028
+          ],
+          "vertices": 1072,
+          "triangles": 856,
+          "material": "ForgedTitanium"
+        },
+        {
+          "node": "fan_ogv_case",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            -0.0125
+          ],
+          "bbox_size": [
+            0.328,
+            0.328,
+            0.395
+          ],
+          "vertices": 992,
+          "triangles": 704,
+          "material": "GraphiteHousing"
+        },
+        {
+          "node": "lpc_booster",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            0.126
+          ],
+          "bbox_size": [
+            0.17,
+            0.17,
+            0.0696
+          ],
+          "vertices": 2832,
+          "triangles": 1896,
+          "material": "MachinedSteel"
+        },
+        {
+          "node": "hpc_rotor_stator",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            0.024
+          ],
+          "bbox_size": [
+            0.168,
+            0.16803,
+            0.0943
+          ],
+          "vertices": 5440,
+          "triangles": 3520,
+          "material": "AnodizedAmber"
+        },
+        {
+          "node": "combustor_annular",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            -0.062
+          ],
+          "bbox_size": [
+            0.166,
+            0.166,
+            0.072
+          ],
+          "vertices": 2560,
+          "triangles": 2560,
+          "material": "ElectrolyticCopper"
+        },
+        {
+          "node": "hpt_stage",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            -0.118
+          ],
+          "bbox_size": [
+            0.17,
+            0.17028,
+            0.0198
+          ],
+          "vertices": 1040,
+          "triangles": 680,
+          "material": "InconelSuperalloy"
+        },
+        {
+          "node": "lpt_stages",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            -0.18
+          ],
+          "bbox_size": [
+            0.204,
+            0.204,
+            0.0707
+          ],
+          "vertices": 3120,
+          "triangles": 2040,
+          "material": "PhosphorBronze"
+        },
+        {
+          "node": "spool_shaft_n1",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            0.007
+          ],
+          "bbox_size": [
+            0.031,
+            0.031,
+            0.45
+          ],
+          "vertices": 256,
+          "triangles": 256,
+          "material": "AnodizedBlue"
+        },
+        {
+          "node": "spool_shaft_n2",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            -0.027
+          ],
+          "bbox_size": [
+            0.053,
+            0.053,
+            0.198
+          ],
+          "vertices": 288,
+          "triangles": 288,
+          "material": "AnodizedAmber"
+        },
+        {
+          "node": "exhaust_nozzle",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            -0.266
+          ],
+          "bbox_size": [
+            0.212,
+            0.212,
+            0.108
+          ],
+          "vertices": 888,
+          "triangles": 792,
+          "material": "CastIronDark"
+        }
+      ],
+      "exhibit_id": "aero-turbofan",
+      "glb_file": "/models/aero-turbofan.glb",
+      "file_size_kb": 548.3
+    },
+    "robot-6axis": {
+      "total_parts": 12,
+      "total_vertices": 34602,
+      "total_triangles": 39112,
+      "bbox_min": [
+        -0.47385,
+        -0.06799,
+        -0.444
+      ],
+      "bbox_max": [
+        1.096,
+        1.565,
+        0.389
+      ],
+      "parts": [
+        {
+          "node": "base_casting",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            -0.08442,
+            0.0905,
+            0.0
+          ],
+          "bbox_size": [
+            0.77885,
+            0.225,
+            0.59994
+          ],
+          "vertices": 1223,
+          "triangles": 1124,
+          "material": "CastIronDark"
+        },
+        {
+          "node": "j1_turret",
+          "parent": "base_casting",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.00084,
+            0.47437,
+            -0.0275
+          ],
+          "bbox_size": [
+            0.51568,
+            0.59874,
+            0.833
+          ],
+          "vertices": 4461,
+          "triangles": 4910,
+          "material": "IndustrialRobotSilver"
+        },
+        {
+          "node": "j1_rv_drive",
+          "parent": "j1_turret",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            -0.00654,
+            0.24201,
+            0.08125
+          ],
+          "bbox_size": [
+            0.34308,
+            0.61999,
+            0.4925
+          ],
+          "vertices": 7808,
+          "triangles": 9552,
+          "material": "AnodizedAmber"
+        },
+        {
+          "node": "j2_lower_arm",
+          "parent": "j1_turret",
+          "pivot": [
+            0.1,
+            0.615,
+            0.0
+          ],
+          "world_center": [
+            0.118,
+            0.94017,
+            0.0225
+          ],
+          "bbox_size": [
+            0.26613,
+            0.82233,
+            0.235
+          ],
+          "vertices": 824,
+          "triangles": 728,
+          "material": "IndustrialRobotSilver"
+        },
+        {
+          "node": "j2_rv_drive",
+          "parent": "j2_lower_arm",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.1,
+            0.615,
+            0.08454
+          ],
+          "bbox_size": [
+            0.21,
+            0.21,
+            0.51492
+          ],
+          "vertices": 7008,
+          "triangles": 8664,
+          "material": "AnodizedBlue"
+        },
+        {
+          "node": "j3_upper_arm",
+          "parent": "j2_lower_arm",
+          "pivot": [
+            0.0,
+            0.705,
+            0.0
+          ],
+          "world_center": [
+            0.11925,
+            1.421,
+            0.02167
+          ],
+          "bbox_size": [
+            0.4895,
+            0.288,
+            0.29943
+          ],
+          "vertices": 1974,
+          "triangles": 1874,
+          "material": "BrushedAluminum"
+        },
+        {
+          "node": "j3_servo_pack",
+          "parent": "j3_upper_arm",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            -0.01151,
+            1.39289,
+            0.0
+          ],
+          "bbox_size": [
+            0.30099,
+            0.22375,
+            0.20952
+          ],
+          "vertices": 3936,
+          "triangles": 3536,
+          "material": "ElectrolyticCopper"
+        },
+        {
+          "node": "j4_forearm",
+          "parent": "j3_upper_arm",
+          "pivot": [
+            0.258,
+            0.135,
+            0.0
+          ],
+          "world_center": [
+            0.6445,
+            1.45515,
+            0.00329
+          ],
+          "bbox_size": [
+            0.573,
+            0.16171,
+            0.16843
+          ],
+          "vertices": 1311,
+          "triangles": 1258,
+          "material": "IndustrialRobotSilver"
+        },
+        {
+          "node": "j5_wrist",
+          "parent": "j4_forearm",
+          "pivot": [
+            0.497,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.855,
+            1.455,
+            0.0
+          ],
+          "bbox_size": [
+            0.12,
+            0.12,
+            0.042
+          ],
+          "vertices": 3062,
+          "triangles": 4500,
+          "material": "MachinedSteel"
+        },
+        {
+          "node": "j6_flange",
+          "parent": "j5_wrist",
+          "pivot": [
+            0.085,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.8825,
+            1.455,
+            0.0
+          ],
+          "bbox_size": [
+            0.147,
+            0.092,
+            0.092
+          ],
+          "vertices": 2851,
+          "triangles": 2894,
+          "material": "DarkAnodizedBlack"
+        },
+        {
+          "node": "end_gripper_body",
+          "parent": "j6_flange",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.9885,
+            1.455,
+            0.0
+          ],
+          "bbox_size": [
+            0.067,
+            0.056,
+            0.124
+          ],
+          "vertices": 48,
+          "triangles": 24,
+          "material": "GraphiteHousing"
+        },
+        {
+          "node": "end_gripper_jaws",
+          "parent": "end_gripper_body",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            1.058,
+            1.455,
+            0.0
+          ],
+          "bbox_size": [
+            0.076,
+            0.02,
+            0.084
+          ],
+          "vertices": 96,
+          "triangles": 48,
+          "material": "AnodizedAmber"
+        }
+      ],
+      "exhibit_id": "robot-6axis",
+      "glb_file": "/models/robot-6axis.glb",
+      "file_size_kb": 1050.6
+    },
+    "watch-escapement": {
+      "total_parts": 9,
+      "total_vertices": 13700,
+      "total_triangles": 12764,
+      "bbox_min": [
+        -0.126,
+        -0.126,
+        -0.022
+      ],
+      "bbox_max": [
+        0.126,
+        0.126,
+        0.043
+      ],
+      "parts": [
+        {
+          "node": "mainplate",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            -0.0125
+          ],
+          "bbox_size": [
+            0.252,
+            0.252,
+            0.019
+          ],
+          "vertices": 1576,
+          "triangles": 1792,
+          "material": "RhodiumPlate"
+        },
+        {
+          "node": "barrel_wheel",
+          "parent": null,
+          "pivot": [
+            -0.068,
+            -0.034,
+            0.0
+          ],
+          "world_center": [
+            -0.068,
+            -0.034,
+            0.0
+          ],
+          "bbox_size": [
+            0.10499,
+            0.10499,
+            0.018
+          ],
+          "vertices": 5664,
+          "triangles": 5280,
+          "material": "HorologyGoldBrass"
+        },
+        {
+          "node": "escape_wheel",
+          "parent": null,
+          "pivot": [
+            0.0,
+            -0.028,
+            0.0
+          ],
+          "world_center": [
+            -0.00032,
+            -0.0279,
+            0.003
+          ],
+          "bbox_size": [
+            0.07534,
+            0.07556,
+            0.03
+          ],
+          "vertices": 2252,
+          "triangles": 1808,
+          "material": "MachinedSteel"
+        },
+        {
+          "node": "pallet_fork",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.012,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.01835,
+            0.003
+          ],
+          "bbox_size": [
+            0.0493,
+            0.0653,
+            0.026
+          ],
+          "vertices": 392,
+          "triangles": 316,
+          "material": "SyntheticRuby"
+        },
+        {
+          "node": "balance_wheel",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.058,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.058,
+            0.014
+          ],
+          "bbox_size": [
+            0.10508,
+            0.10508,
+            0.048
+          ],
+          "vertices": 1120,
+          "triangles": 968,
+          "material": "HorologyGoldBrass"
+        },
+        {
+          "node": "hairspring",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.058,
+            0.0
+          ],
+          "world_center": [
+            0.00115,
+            0.0583,
+            0.027
+          ],
+          "bbox_size": [
+            0.0569,
+            0.05751,
+            0.0035
+          ],
+          "vertices": 1344,
+          "triangles": 1332,
+          "material": "BluedSteel"
+        },
+        {
+          "node": "balance_cock",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.036,
+            0.0625,
+            0.0165
+          ],
+          "bbox_size": [
+            0.098,
+            0.035,
+            0.053
+          ],
+          "vertices": 272,
+          "triangles": 248,
+          "material": "BrushedAluminum"
+        },
+        {
+          "node": "pallet_bridge",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.035,
+            -0.008,
+            0.00537
+          ],
+          "bbox_size": [
+            0.082,
+            0.056,
+            0.03075
+          ],
+          "vertices": 48,
+          "triangles": 24,
+          "material": "RhodiumPlate"
+        },
+        {
+          "node": "bridge_screws",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.065,
+            0.031,
+            0.02
+          ],
+          "bbox_size": [
+            0.01878,
+            0.09498,
+            0.046
+          ],
+          "vertices": 1032,
+          "triangles": 996,
+          "material": "BluedSteel"
+        }
+      ],
+      "exhibit_id": "watch-escapement",
+      "glb_file": "/models/watch-escapement.glb",
+      "file_size_kb": 403.6
+    },
+    "engine-v8": {
+      "total_parts": 26,
+      "total_vertices": 25912,
+      "total_triangles": 24116,
+      "bbox_min": [
+        -0.225,
+        -0.1055,
+        -0.193
+      ],
+      "bbox_max": [
+        0.225,
+        0.228,
+        0.192
+      ],
+      "parts": [
+        {
+          "node": "v8_oil_pan",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            -0.07125,
+            0.0
+          ],
+          "bbox_size": [
+            0.22,
+            0.0685,
+            0.358
+          ],
+          "vertices": 216,
+          "triangles": 108,
+          "material": "CastIronDark"
+        },
+        {
+          "node": "v8_block",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.05269,
+            0.0
+          ],
+          "bbox_size": [
+            0.29274,
+            0.18737,
+            0.336
+          ],
+          "vertices": 2024,
+          "triangles": 2060,
+          "material": "GraphiteHousing"
+        },
+        {
+          "node": "v8_crankshaft",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            -0.001
+          ],
+          "bbox_size": [
+            0.08673,
+            0.087,
+            0.374
+          ],
+          "vertices": 1312,
+          "triangles": 1080,
+          "material": "ChromeShaftSteel"
+        },
+        {
+          "node": "v8_flywheel",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            -0.0005
+          ],
+          "bbox_size": [
+            0.18479,
+            0.18479,
+            0.385
+          ],
+          "vertices": 7648,
+          "triangles": 7136,
+          "material": "HardenedGearSteel"
+        },
+        {
+          "node": "piston_L0",
+          "parent": "pistons_left_bank",
+          "pivot": [
+            -0.08988,
+            0.08988,
+            0.097
+          ],
+          "world_center": [
+            -0.09243,
+            0.09243,
+            0.097
+          ],
+          "bbox_size": [
+            0.06732,
+            0.06732,
+            0.0604
+          ],
+          "vertices": 528,
+          "triangles": 524,
+          "material": "MachinedSteel"
+        },
+        {
+          "node": "conrod_L0",
+          "parent": "conrods_left_bank",
+          "pivot": [
+            -0.08988,
+            0.08988,
+            0.097
+          ],
+          "world_center": [
+            -0.04066,
+            0.05571,
+            0.097
+          ],
+          "bbox_size": [
+            0.12224,
+            0.09234,
+            0.016
+          ],
+          "vertices": 392,
+          "triangles": 380,
+          "material": "ForgedTitanium"
+        },
+        {
+          "node": "piston_L1",
+          "parent": "pistons_left_bank",
+          "pivot": [
+            -0.08988,
+            0.08988,
+            0.027
+          ],
+          "world_center": [
+            -0.09243,
+            0.09243,
+            0.027
+          ],
+          "bbox_size": [
+            0.06732,
+            0.06732,
+            0.0604
+          ],
+          "vertices": 528,
+          "triangles": 524,
+          "material": "MachinedSteel"
+        },
+        {
+          "node": "conrod_L1",
+          "parent": "conrods_left_bank",
+          "pivot": [
+            -0.08988,
+            0.08988,
+            0.027
+          ],
+          "world_center": [
+            -0.05571,
+            0.04066,
+            0.027
+          ],
+          "bbox_size": [
+            0.09234,
+            0.12224,
+            0.016
+          ],
+          "vertices": 392,
+          "triangles": 380,
+          "material": "ForgedTitanium"
+        },
+        {
+          "node": "piston_L2",
+          "parent": "pistons_left_bank",
+          "pivot": [
+            -0.05988,
+            0.05988,
+            -0.043
+          ],
+          "world_center": [
+            -0.06243,
+            0.06243,
+            -0.043
+          ],
+          "bbox_size": [
+            0.06732,
+            0.06732,
+            0.0604
+          ],
+          "vertices": 528,
+          "triangles": 524,
+          "material": "MachinedSteel"
+        },
+        {
+          "node": "conrod_L2",
+          "parent": "conrods_left_bank",
+          "pivot": [
+            -0.05988,
+            0.05988,
+            -0.043
+          ],
+          "world_center": [
+            -0.01066,
+            0.02571,
+            -0.043
+          ],
+          "bbox_size": [
+            0.12224,
+            0.09234,
+            0.016
+          ],
+          "vertices": 392,
+          "triangles": 380,
+          "material": "ForgedTitanium"
+        },
+        {
+          "node": "piston_L3",
+          "parent": "pistons_left_bank",
+          "pivot": [
+            -0.05988,
+            0.05988,
+            -0.113
+          ],
+          "world_center": [
+            -0.06243,
+            0.06243,
+            -0.113
+          ],
+          "bbox_size": [
+            0.06732,
+            0.06732,
+            0.0604
+          ],
+          "vertices": 528,
+          "triangles": 524,
+          "material": "MachinedSteel"
+        },
+        {
+          "node": "conrod_L3",
+          "parent": "conrods_left_bank",
+          "pivot": [
+            -0.05988,
+            0.05988,
+            -0.113
+          ],
+          "world_center": [
+            -0.02571,
+            0.01066,
+            -0.113
+          ],
+          "bbox_size": [
+            0.09234,
+            0.12224,
+            0.016
+          ],
+          "vertices": 392,
+          "triangles": 380,
+          "material": "ForgedTitanium"
+        },
+        {
+          "node": "piston_R0",
+          "parent": "pistons_right_bank",
+          "pivot": [
+            0.08988,
+            0.08988,
+            0.113
+          ],
+          "world_center": [
+            0.09243,
+            0.09243,
+            0.113
+          ],
+          "bbox_size": [
+            0.06732,
+            0.06732,
+            0.0604
+          ],
+          "vertices": 528,
+          "triangles": 524,
+          "material": "MachinedSteel"
+        },
+        {
+          "node": "conrod_R0",
+          "parent": "conrods_right_bank",
+          "pivot": [
+            0.08988,
+            0.08988,
+            0.113
+          ],
+          "world_center": [
+            0.04066,
+            0.05571,
+            0.113
+          ],
+          "bbox_size": [
+            0.12224,
+            0.09234,
+            0.016
+          ],
+          "vertices": 392,
+          "triangles": 380,
+          "material": "ForgedTitanium"
+        },
+        {
+          "node": "piston_R1",
+          "parent": "pistons_right_bank",
+          "pivot": [
+            0.05988,
+            0.05988,
+            0.043
+          ],
+          "world_center": [
+            0.06243,
+            0.06243,
+            0.043
+          ],
+          "bbox_size": [
+            0.06732,
+            0.06732,
+            0.0604
+          ],
+          "vertices": 528,
+          "triangles": 524,
+          "material": "MachinedSteel"
+        },
+        {
+          "node": "conrod_R1",
+          "parent": "conrods_right_bank",
+          "pivot": [
+            0.05988,
+            0.05988,
+            0.043
+          ],
+          "world_center": [
+            0.01066,
+            0.02571,
+            0.043
+          ],
+          "bbox_size": [
+            0.12224,
+            0.09234,
+            0.016
+          ],
+          "vertices": 392,
+          "triangles": 380,
+          "material": "ForgedTitanium"
+        },
+        {
+          "node": "piston_R2",
+          "parent": "pistons_right_bank",
+          "pivot": [
+            0.08988,
+            0.08988,
+            -0.027
+          ],
+          "world_center": [
+            0.09243,
+            0.09243,
+            -0.027
+          ],
+          "bbox_size": [
+            0.06732,
+            0.06732,
+            0.0604
+          ],
+          "vertices": 528,
+          "triangles": 524,
+          "material": "MachinedSteel"
+        },
+        {
+          "node": "conrod_R2",
+          "parent": "conrods_right_bank",
+          "pivot": [
+            0.08988,
+            0.08988,
+            -0.027
+          ],
+          "world_center": [
+            0.05571,
+            0.04066,
+            -0.027
+          ],
+          "bbox_size": [
+            0.09234,
+            0.12224,
+            0.016
+          ],
+          "vertices": 392,
+          "triangles": 380,
+          "material": "ForgedTitanium"
+        },
+        {
+          "node": "piston_R3",
+          "parent": "pistons_right_bank",
+          "pivot": [
+            0.05988,
+            0.05988,
+            -0.097
+          ],
+          "world_center": [
+            0.06243,
+            0.06243,
+            -0.097
+          ],
+          "bbox_size": [
+            0.06732,
+            0.06732,
+            0.0604
+          ],
+          "vertices": 528,
+          "triangles": 524,
+          "material": "MachinedSteel"
+        },
+        {
+          "node": "conrod_R3",
+          "parent": "conrods_right_bank",
+          "pivot": [
+            0.05988,
+            0.05988,
+            -0.097
+          ],
+          "world_center": [
+            0.02571,
+            0.01066,
+            -0.097
+          ],
+          "bbox_size": [
+            0.09234,
+            0.12224,
+            0.016
+          ],
+          "vertices": 392,
+          "triangles": 380,
+          "material": "ForgedTitanium"
+        },
+        {
+          "node": "v8_head_left",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            -0.13895,
+            0.13895,
+            -0.008
+          ],
+          "bbox_size": [
+            0.11384,
+            0.11384,
+            0.328
+          ],
+          "vertices": 48,
+          "triangles": 24,
+          "material": "BrushedAluminum"
+        },
+        {
+          "node": "v8_head_right",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.13895,
+            0.13895,
+            0.008
+          ],
+          "bbox_size": [
+            0.11384,
+            0.11384,
+            0.328
+          ],
+          "vertices": 48,
+          "triangles": 24,
+          "material": "BrushedAluminum"
+        },
+        {
+          "node": "v8_cam_left",
+          "parent": null,
+          "pivot": [
+            -0.14496,
+            0.14496,
+            -0.008
+          ],
+          "world_center": [
+            -0.14496,
+            0.14496,
+            -0.001
+          ],
+          "bbox_size": [
+            0.05399,
+            0.05399,
+            0.344
+          ],
+          "vertices": 3184,
+          "triangles": 2860,
+          "material": "AnodizedBlue"
+        },
+        {
+          "node": "v8_cam_right",
+          "parent": null,
+          "pivot": [
+            0.14496,
+            0.14496,
+            0.008
+          ],
+          "world_center": [
+            0.14496,
+            0.14496,
+            0.015
+          ],
+          "bbox_size": [
+            0.05399,
+            0.05399,
+            0.344
+          ],
+          "vertices": 3184,
+          "triangles": 2860,
+          "material": "AnodizedBlue"
+        },
+        {
+          "node": "v8_intake_manifold",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.196,
+            0.018
+          ],
+          "bbox_size": [
+            0.145,
+            0.064,
+            0.328
+          ],
+          "vertices": 344,
+          "triangles": 284,
+          "material": "AnodizedAmber"
+        },
+        {
+          "node": "v8_exhaust_headers",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.10396,
+            -0.025
+          ],
+          "bbox_size": [
+            0.45,
+            0.05751,
+            0.32
+          ],
+          "vertices": 544,
+          "triangles": 448,
+          "material": "InconelSuperalloy"
+        }
+      ],
+      "exhibit_id": "engine-v8",
+      "glb_file": "/models/engine-v8.glb",
+      "file_size_kb": 714.5
+    },
+    "motor-pmsm": {
+      "total_parts": 11,
+      "total_vertices": 23560,
+      "total_triangles": 22840,
+      "bbox_min": [
+        -0.129,
+        -0.129,
+        -0.152
+      ],
+      "bbox_max": [
+        0.158,
+        0.163,
+        0.201
+      ],
+      "parts": [
+        {
+          "node": "pmsm_housing_inner",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bbox_size": [
+            0.243,
+            0.243,
+            0.204
+          ],
+          "vertices": 3200,
+          "triangles": 3200,
+          "material": "BrushedAluminum"
+        },
+        {
+          "node": "pmsm_water_jacket",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0145,
+            0.0,
+            0.0
+          ],
+          "bbox_size": [
+            0.287,
+            0.258,
+            0.208
+          ],
+          "vertices": 832,
+          "triangles": 832,
+          "material": "GraphiteHousing"
+        },
+        {
+          "node": "pmsm_stator_core",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bbox_size": [
+            0.2116,
+            0.2116,
+            0.156
+          ],
+          "vertices": 1920,
+          "triangles": 1536,
+          "material": "SiliconSteelCore"
+        },
+        {
+          "node": "pmsm_hairpin_windings",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            -0.0,
+            0.00147
+          ],
+          "bbox_size": [
+            0.18323,
+            0.18323,
+            0.22065
+          ],
+          "vertices": 6912,
+          "triangles": 3456,
+          "material": "ElectrolyticCopper"
+        },
+        {
+          "node": "pmsm_rotor_core",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bbox_size": [
+            0.139,
+            0.139,
+            0.152
+          ],
+          "vertices": 512,
+          "triangles": 512,
+          "material": "MachinedSteel"
+        },
+        {
+          "node": "pmsm_ndfeb_magnets",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bbox_size": [
+            0.12273,
+            0.12273,
+            0.157
+          ],
+          "vertices": 384,
+          "triangles": 192,
+          "material": "AnodizedAmber"
+        },
+        {
+          "node": "pmsm_shaft",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            0.0245
+          ],
+          "bbox_size": [
+            0.052,
+            0.052,
+            0.353
+          ],
+          "vertices": 2160,
+          "triangles": 2016,
+          "material": "ChromeShaftSteel"
+        },
+        {
+          "node": "pmsm_resolver",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            -0.125
+          ],
+          "bbox_size": [
+            0.108,
+            0.108,
+            0.014
+          ],
+          "vertices": 672,
+          "triangles": 672,
+          "material": "PhosphorBronze"
+        },
+        {
+          "node": "pmsm_bearings",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            0.007
+          ],
+          "bbox_size": [
+            0.104,
+            0.104,
+            0.238
+          ],
+          "vertices": 5568,
+          "triangles": 9040,
+          "material": "ChromeShaftSteel"
+        },
+        {
+          "node": "pmsm_endshield_front",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            0.122
+          ],
+          "bbox_size": [
+            0.256,
+            0.256,
+            0.036
+          ],
+          "vertices": 768,
+          "triangles": 768,
+          "material": "IndustrialRobotSilver"
+        },
+        {
+          "node": "pmsm_endshield_rear",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0175,
+            -0.0795
+          ],
+          "bbox_size": [
+            0.256,
+            0.291,
+            0.137
+          ],
+          "vertices": 632,
+          "triangles": 616,
+          "material": "CastIronDark"
+        }
+      ],
+      "exhibit_id": "motor-pmsm",
+      "glb_file": "/models/motor-pmsm.glb",
+      "file_size_kb": 695.8
+    },
+    "auto-differential": {
+      "total_parts": 11,
+      "total_vertices": 23296,
+      "total_triangles": 25180,
+      "bbox_min": [
+        -0.258,
+        -0.126,
+        -0.225
+      ],
+      "bbox_max": [
+        0.258,
+        0.126,
+        0.09411
+      ],
+      "parts": [
+        {
+          "node": "diff_housing_main",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            -0.0635
+          ],
+          "bbox_size": [
+            0.44,
+            0.252,
+            0.243
+          ],
+          "vertices": 1184,
+          "triangles": 1184,
+          "material": "CastIronDark"
+        },
+        {
+          "node": "input_pinion_shaft",
+          "parent": null,
+          "pivot": [
+            -0.056,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            -0.056,
+            0.0,
+            -0.1435
+          ],
+          "bbox_size": [
+            0.076,
+            0.076,
+            0.163
+          ],
+          "vertices": 1720,
+          "triangles": 1612,
+          "material": "AnodizedAmber"
+        },
+        {
+          "node": "pinion_bearings",
+          "parent": null,
+          "pivot": [
+            -0.056,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            -0.056,
+            0.0,
+            -0.1465
+          ],
+          "bbox_size": [
+            0.068,
+            0.068,
+            0.059
+          ],
+          "vertices": 5056,
+          "triangles": 8032,
+          "material": "ChromeShaftSteel"
+        },
+        {
+          "node": "ring_crown_gear",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            -0.045,
+            0.0,
+            -9e-05
+          ],
+          "bbox_size": [
+            0.022,
+            0.18855,
+            0.1884
+          ],
+          "vertices": 4056,
+          "triangles": 3744,
+          "material": "HardenedGearSteel"
+        },
+        {
+          "node": "diff_carrier_cage",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            -0.001,
+            0.0,
+            -0.0
+          ],
+          "bbox_size": [
+            0.114,
+            0.136,
+            0.136
+          ],
+          "vertices": 688,
+          "triangles": 664,
+          "material": "BrushedAluminum"
+        },
+        {
+          "node": "spider_cross_shaft",
+          "parent": "diff_carrier_cage",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bbox_size": [
+            0.01683,
+            0.128,
+            0.017
+          ],
+          "vertices": 88,
+          "triangles": 84,
+          "material": "ChromeShaftSteel"
+        },
+        {
+          "node": "spider_top",
+          "parent": "spider_bevel_gears",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            -0.036,
+            0.0
+          ],
+          "bbox_size": [
+            0.05875,
+            0.016,
+            0.05875
+          ],
+          "vertices": 1248,
+          "triangles": 1152,
+          "material": "PhosphorBronze"
+        },
+        {
+          "node": "spider_bot",
+          "parent": "spider_bevel_gears",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.036,
+            -0.0
+          ],
+          "bbox_size": [
+            0.05875,
+            0.016,
+            0.05875
+          ],
+          "vertices": 1248,
+          "triangles": 1152,
+          "material": "PhosphorBronze"
+        },
+        {
+          "node": "axle_left_gear",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            -0.142,
+            0.0,
+            -0.0
+          ],
+          "bbox_size": [
+            0.232,
+            0.096,
+            0.096
+          ],
+          "vertices": 2032,
+          "triangles": 1900,
+          "material": "AnodizedBlue"
+        },
+        {
+          "node": "axle_right_gear",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.142,
+            0.0,
+            0.0
+          ],
+          "bbox_size": [
+            0.232,
+            0.096,
+            0.096
+          ],
+          "vertices": 2032,
+          "triangles": 1900,
+          "material": "MachinedSteel"
+        },
+        {
+          "node": "diff_rear_cover",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            0.0705
+          ],
+          "bbox_size": [
+            0.252,
+            0.252,
+            0.047
+          ],
+          "vertices": 3944,
+          "triangles": 3756,
+          "material": "GraphiteHousing"
+        }
+      ],
+      "exhibit_id": "auto-differential",
+      "glb_file": "/models/auto-differential.glb",
+      "file_size_kb": 685.1
+    },
+    "robot-scara": {
+      "total_parts": 10,
+      "total_vertices": 15808,
+      "total_triangles": 16948,
+      "bbox_min": [
+        -0.12,
+        0.0,
+        -0.12
+      ],
+      "bbox_max": [
+        0.66,
+        0.609,
+        0.12
+      ],
+      "parts": [
+        {
+          "node": "scara_base",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.1475,
+            0.0
+          ],
+          "bbox_size": [
+            0.24,
+            0.295,
+            0.24
+          ],
+          "vertices": 376,
+          "triangles": 364,
+          "material": "CastIronDark"
+        },
+        {
+          "node": "scara_j1_drive",
+          "parent": "scara_base",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.1645,
+            0.0
+          ],
+          "bbox_size": [
+            0.148,
+            0.219,
+            0.148
+          ],
+          "vertices": 2896,
+          "triangles": 4628,
+          "material": "AnodizedAmber"
+        },
+        {
+          "node": "scara_arm1",
+          "parent": "scara_base",
+          "pivot": [
+            0.0,
+            0.3,
+            0.0
+          ],
+          "world_center": [
+            0.1575,
+            0.331,
+            0.0
+          ],
+          "bbox_size": [
+            0.471,
+            0.062,
+            0.156
+          ],
+          "vertices": 632,
+          "triangles": 620,
+          "material": "IndustrialRobotSilver"
+        },
+        {
+          "node": "scara_j2_drive",
+          "parent": "scara_arm1",
+          "pivot": [
+            0.325,
+            0.062,
+            0.0
+          ],
+          "world_center": [
+            0.325,
+            0.382,
+            0.0
+          ],
+          "bbox_size": [
+            0.084,
+            0.13,
+            0.084
+          ],
+          "vertices": 112,
+          "triangles": 108,
+          "material": "AnodizedBlue"
+        },
+        {
+          "node": "scara_arm2_chassis",
+          "parent": "scara_arm1",
+          "pivot": [
+            0.325,
+            0.064,
+            0.0
+          ],
+          "world_center": [
+            0.4585,
+            0.377,
+            0.0
+          ],
+          "bbox_size": [
+            0.399,
+            0.026,
+            0.132
+          ],
+          "vertices": 600,
+          "triangles": 588,
+          "material": "BrushedAluminum"
+        },
+        {
+          "node": "scara_top_hood",
+          "parent": "scara_arm2_chassis",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.4585,
+            0.456,
+            -0.0
+          ],
+          "bbox_size": [
+            0.403,
+            0.132,
+            0.136
+          ],
+          "vertices": 648,
+          "triangles": 612,
+          "material": "GraphiteHousing"
+        },
+        {
+          "node": "scara_z_theta_motors",
+          "parent": "scara_arm2_chassis",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.48213,
+            0.446,
+            -0.0
+          ],
+          "bbox_size": [
+            0.23574,
+            0.108,
+            0.104
+          ],
+          "vertices": 584,
+          "triangles": 564,
+          "material": "ElectrolyticCopper"
+        },
+        {
+          "node": "scara_ball_nut_spline",
+          "parent": "scara_arm2_chassis",
+          "pivot": [
+            0.275,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.6,
+            0.4565,
+            -0.0
+          ],
+          "bbox_size": [
+            0.07038,
+            0.087,
+            0.07016
+          ],
+          "vertices": 6240,
+          "triangles": 5760,
+          "material": "PhosphorBronze"
+        },
+        {
+          "node": "scara_quill_shaft",
+          "parent": "scara_arm2_chassis",
+          "pivot": [
+            0.275,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.6,
+            0.404,
+            -0.0
+          ],
+          "bbox_size": [
+            0.0304,
+            0.41,
+            0.0304
+          ],
+          "vertices": 3296,
+          "triangles": 3296,
+          "material": "ChromeShaftSteel"
+        },
+        {
+          "node": "scara_end_effector",
+          "parent": "scara_quill_shaft",
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.6,
+            0.176,
+            0.0
+          ],
+          "bbox_size": [
+            0.072,
+            0.048,
+            0.056
+          ],
+          "vertices": 424,
+          "triangles": 408,
+          "material": "AnodizedAmber"
+        }
+      ],
+      "exhibit_id": "robot-scara",
+      "glb_file": "/models/robot-scara.glb",
+      "file_size_kb": 479.0
+    },
+    "camera-zoom-lens": {
+      "total_parts": 19,
+      "total_vertices": 14660,
+      "total_triangles": 17180,
+      "bbox_min": [
+        -0.064,
+        -0.064,
+        -0.128
+      ],
+      "bbox_max": [
+        0.064,
+        0.064,
+        0.124
+      ],
+      "parts": [
+        {
+          "node": "lens_mount_bayonet",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            -0.116
+          ],
+          "bbox_size": [
+            0.112,
+            0.112,
+            0.024
+          ],
+          "vertices": 840,
+          "triangles": 804,
+          "material": "ChromeShaftSteel"
+        },
+        {
+          "node": "lens_rear_group",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            -0.091
+          ],
+          "bbox_size": [
+            0.068,
+            0.068,
+            0.016
+          ],
+          "vertices": 1792,
+          "triangles": 2848,
+          "material": "OpticalFlintGlass"
+        },
+        {
+          "node": "lens_outer_barrel",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            0.01
+          ],
+          "bbox_size": [
+            0.128,
+            0.128,
+            0.228
+          ],
+          "vertices": 804,
+          "triangles": 972,
+          "material": "DarkAnodizedBlack"
+        },
+        {
+          "node": "lens_zoom_ring",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            -0.004
+          ],
+          "bbox_size": [
+            0.1258,
+            0.1258,
+            0.06
+          ],
+          "vertices": 1664,
+          "triangles": 1088,
+          "material": "MatteRubberGrip"
+        },
+        {
+          "node": "lens_cam_cylinder",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            -0.0,
+            -0.00036,
+            -0.006
+          ],
+          "bbox_size": [
+            0.09944,
+            0.09873,
+            0.144
+          ],
+          "vertices": 2064,
+          "triangles": 1416,
+          "material": "BrushedAluminum"
+        },
+        {
+          "node": "lens_compensator_group",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            -0.046
+          ],
+          "world_center": [
+            0.004,
+            0.0,
+            -0.04525
+          ],
+          "bbox_size": [
+            0.094,
+            0.09083,
+            0.0175
+          ],
+          "vertices": 1864,
+          "triangles": 2884,
+          "material": "OpticalCrownGlass"
+        },
+        {
+          "node": "lens_iris_unit",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            -0.008
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            -0.008
+          ],
+          "bbox_size": [
+            0.089,
+            0.089,
+            0.01
+          ],
+          "vertices": 384,
+          "triangles": 384,
+          "material": "AnodizedAmber"
+        },
+        {
+          "node": "iris_blade_0",
+          "parent": "lens_iris_unit",
+          "pivot": [
+            0.035,
+            0.0,
+            0.001
+          ],
+          "world_center": [
+            0.023,
+            0.007,
+            -0.007
+          ],
+          "bbox_size": [
+            0.03007,
+            0.01993,
+            0.0008
+          ],
+          "vertices": 24,
+          "triangles": 12,
+          "material": "GraphiteHousing"
+        },
+        {
+          "node": "iris_blade_1",
+          "parent": "lens_iris_unit",
+          "pivot": [
+            0.02681,
+            0.0225,
+            0.0016
+          ],
+          "world_center": [
+            0.01312,
+            0.02015,
+            -0.0064
+          ],
+          "bbox_size": [
+            0.03007,
+            0.01989,
+            0.0008
+          ],
+          "vertices": 24,
+          "triangles": 12,
+          "material": "GraphiteHousing"
+        },
+        {
+          "node": "iris_blade_2",
+          "parent": "lens_iris_unit",
+          "pivot": [
+            0.00608,
+            0.03447,
+            0.0022
+          ],
+          "world_center": [
+            -0.0029,
+            0.02387,
+            -0.0058
+          ],
+          "bbox_size": [
+            0.02354,
+            0.02974,
+            0.0008
+          ],
+          "vertices": 24,
+          "triangles": 12,
+          "material": "GraphiteHousing"
+        },
+        {
+          "node": "iris_blade_3",
+          "parent": "lens_iris_unit",
+          "pivot": [
+            -0.0175,
+            0.03031,
+            0.001
+          ],
+          "world_center": [
+            -0.01756,
+            0.01642,
+            -0.007
+          ],
+          "bbox_size": [
+            0.01567,
+            0.02948,
+            0.0008
+          ],
+          "vertices": 24,
+          "triangles": 12,
+          "material": "GraphiteHousing"
+        },
+        {
+          "node": "iris_blade_4",
+          "parent": "lens_iris_unit",
+          "pivot": [
+            -0.03289,
+            0.01197,
+            0.0016
+          ],
+          "world_center": [
+            -0.02401,
+            0.00129,
+            -0.0064
+          ],
+          "bbox_size": [
+            0.02851,
+            0.02644,
+            0.0008
+          ],
+          "vertices": 24,
+          "triangles": 12,
+          "material": "GraphiteHousing"
+        },
+        {
+          "node": "iris_blade_5",
+          "parent": "lens_iris_unit",
+          "pivot": [
+            -0.03289,
+            -0.01197,
+            0.0022
+          ],
+          "world_center": [
+            -0.01922,
+            -0.01444,
+            -0.0058
+          ],
+          "bbox_size": [
+            0.02801,
+            0.01103,
+            0.0008
+          ],
+          "vertices": 24,
+          "triangles": 12,
+          "material": "GraphiteHousing"
+        },
+        {
+          "node": "iris_blade_6",
+          "parent": "lens_iris_unit",
+          "pivot": [
+            -0.0175,
+            -0.03031,
+            0.001
+          ],
+          "world_center": [
+            -0.00544,
+            -0.02342,
+            -0.007
+          ],
+          "bbox_size": [
+            0.02853,
+            0.02641,
+            0.0008
+          ],
+          "vertices": 24,
+          "triangles": 12,
+          "material": "GraphiteHousing"
+        },
+        {
+          "node": "iris_blade_7",
+          "parent": "lens_iris_unit",
+          "pivot": [
+            0.00608,
+            -0.03447,
+            0.0016
+          ],
+          "world_center": [
+            0.01089,
+            -0.02144,
+            -0.0064
+          ],
+          "bbox_size": [
+            0.01572,
+            0.02949,
+            0.0008
+          ],
+          "vertices": 24,
+          "triangles": 12,
+          "material": "GraphiteHousing"
+        },
+        {
+          "node": "iris_blade_8",
+          "parent": "lens_iris_unit",
+          "pivot": [
+            0.02681,
+            -0.0225,
+            0.0022
+          ],
+          "world_center": [
+            0.02212,
+            -0.00942,
+            -0.0058
+          ],
+          "bbox_size": [
+            0.02351,
+            0.02975,
+            0.0008
+          ],
+          "vertices": 24,
+          "triangles": 12,
+          "material": "GraphiteHousing"
+        },
+        {
+          "node": "lens_variator_group",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.032
+          ],
+          "world_center": [
+            0.00197,
+            -0.00346,
+            0.032
+          ],
+          "bbox_size": [
+            0.09195,
+            0.09492,
+            0.018
+          ],
+          "vertices": 1864,
+          "triangles": 2884,
+          "material": "OpticalFlintGlass"
+        },
+        {
+          "node": "lens_usm_focus",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            0.07375
+          ],
+          "bbox_size": [
+            0.1024,
+            0.1024,
+            0.0205
+          ],
+          "vertices": 1280,
+          "triangles": 848,
+          "material": "PhosphorBronze"
+        },
+        {
+          "node": "lens_front_element",
+          "parent": null,
+          "pivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "world_center": [
+            0.0,
+            0.0,
+            0.108
+          ],
+          "bbox_size": [
+            0.114,
+            0.114,
+            0.024
+          ],
+          "vertices": 1888,
+          "triangles": 2944,
+          "material": "OpticalCrownGlass"
+        }
+      ],
+      "exhibit_id": "camera-zoom-lens",
+      "glb_file": "/models/camera-zoom-lens.glb",
+      "file_size_kb": 441.8
+    }
+  }
+}
